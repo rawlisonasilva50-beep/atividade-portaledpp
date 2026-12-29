@@ -1,0 +1,30 @@
+CSD FACÇÃO LTDA — SITE INSTITUCIONAL
+
+Estrutura:
+- index.html
+- sobre.html
+- politica-de-privacidade.html
+- termos-de-uso.html
+- css/style.css
+- js/script.js
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie toda a pasta mantendo a estrutura de diretórios para sua hospedagem.
+
+Tecnologias:
+- HTML5
+- CSS personalizado
+- Bootstrap 5.3.3 via CDN
+- Bootstrap Icons via CDN
+
+IMAGENS:
+O layout usa imagens remotas do Unsplash como imagens provisórias/de referência. Antes da publicação, substitua-as pelas imagens que você enviar ou por imagens cuja licença e origem tenham sido verificadas. As imagens remotas dependem de conexão com a internet.
+
+IMPORTANTE PARA GOOGLE ADS E LGPD:
+- Nenhum site garante aprovação no Google Ads. Revise as políticas e a página de destino antes de anunciar.
+- A Política de Privacidade é um modelo inicial. Ajuste-a ao que o site realmente coleta e às ferramentas que instalar (formulários, cookies, Analytics, tags/pixels de publicidade, etc.).
+- Não há formulário de envio de dados nem tags de rastreamento instaladas neste pacote.
+- Verifique os dados cadastrais, telefone, e-mail e endereço antes de publicar.
+- Recomenda-se revisão jurídica dos documentos legais conforme a operação efetiva da empresa.
